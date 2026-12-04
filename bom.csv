@@ -1,8 +1,12 @@
-LIST OF MATERIALS NEEDED:
-Raspberry Pi Pico (1x, ~$5)
+## LIST OF MATERIALS NEEDED:
 
-30mm Arcade Pushbuttons (4x pack with wires, ~$8)
+Item,Quantity,Unit Price (CAD),Total (CAD),Link,Notes
+Freenove Raspberry Pi Pico (Pre-Soldered Header),1,19.95,19.95,https://www.amazon.ca/...,Includes USB cable
+uxcell 30mm Arcade Pushbuttons (6-pack (4 used)),1,16.89,16.89,https://www.amazon.ca/...,Minimum pack size for 4 buttons
+Male-to-Female Dupont Jumper Wires,1,7.99,7.99,https://www.amazon.ca/...,Connects buttons & LED stick to breadboard
+ELEGOO 400-Point Breadboard (3-pack),1,9.99,9.99,https://www.amazon.ca/...,Minimum pack size
+WS2812B 8-Bit NeoPixel LED Stick,1,8.99,8.99,https://www.amazon.ca/...,Boss health bar display
+Enclosure Box,1,0.00,0.00,N/A,3D printing locally / already owned
 
-Solderless Breadboard + Jumper Wires (1x kit, ~$6)
-
-Optional: WS2812B / NeoPixel LED Strip (1x, ~$6) if you want the physical boss health bar on the box.
+Total: $72.61
+estimated Ontario HST/shipping: free
