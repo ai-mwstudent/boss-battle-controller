@@ -1,6 +1,6 @@
 # COREBREAKER: four-button boss-battle controller
 
-A small, offline arcade demo for a Raspberry Pi Pico and four momentary arcade buttons.
+A small arcade demo for a Raspberry Pi Pico and four arcade buttons.
 
 ## The two scripts
 
