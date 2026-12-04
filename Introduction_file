@@ -1,0 +1,6 @@
+## Introduction
+
+A 4-button controller powered by a Raspberry Pi Pico, built to play my boss-battle game COREBREAKER, in addition, it has a 2×2  button layout 
+and I designe the enclosure. To use it, just plug the Raspberry Pi Pico into a USB, launch the game, and press the four arcade buttons wired to
+GP2, GP3, GP4, and GP5 to trigger different functions. I made it to build a physical controller instead of just using a keyboard, and I thought a
+battle game would be fun to play and demo, and it'd be a different experience compared to my other, more 'civil' making models.
